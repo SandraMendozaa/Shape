@@ -37,10 +37,6 @@ A Java project that uses an abstract class and inheritance to work out the surfa
     Surface Area: 83.23
     Volume: 47.12
 
-## UML Diagram
-
-![UML Diagram](Shape_UML.png)
-
 ## Author
 
 Sandra Mendoza
